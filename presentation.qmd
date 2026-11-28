@@ -1,0 +1,41 @@
+---
+title: "Water Balance Model"
+subtitle: "Comparing model outputs across varying water capacities "
+author: "Niklas, Lara"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    width: 1600
+    height: 1100
+---
+
+## Results
+
+<iframe
+  data-src="water_balance_all_years.html"
+  title="Results"
+  width="100%"
+  height="100%"
+  style="border: none;">
+</iframe>
+
+## Results
+<iframe
+  data-src="water_balance_2012-2014.html"
+  title="Results"
+  width="100%"
+  height="100%"
+  style="border: none;">
+</iframe>
+
+
+## Conclusions
+
+- A lower water capacity leads to drier soil, especially in the warm months.
+- In warmer and drier climates (Spain) this leads to times with completely dried out soil. 
+
+- In the summer months the soil does not completely dry out in sweden and germany -> model issue or realistic respresentation?
+    - look into the model: is there a cutoff where no more water is taken from the soil?
+    - a days precipitation is represented as soil moisture because its runoff is only accounted for on the next timestep (?)
