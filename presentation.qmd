@@ -25,7 +25,7 @@ chart = Path("water_balance_all_years.html").read_text(encoding="utf-8")
 print(
     f'<iframe data-preload srcdoc="{escape(chart, quote=True)}" '
     'title="Results" '
-    'style="width:100%; height:70vh; max-height:none; border:none;">'
+    'style="width:100%; height:80vh; max-height:none; border:none;">'
     '</iframe>'
 )
 ```
