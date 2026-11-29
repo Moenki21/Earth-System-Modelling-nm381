@@ -145,27 +145,40 @@ Niklas, Lara
 </div>
 
 </section>
-<section id="results" class="slide level2">
-<h2>Results</h2>
-<iframe data-src="water_balance_all_years.html" title="Results" width="100%" height="100%" style="border: none;">
-</iframe>
-</section>
-<section id="results-1" class="slide level2">
-<h2>Results</h2>
-<iframe data-src="water_balance_2012-2014.html" title="Results" width="100%" height="100%" style="border: none;">
-</iframe>
-</section>
-<section id="conclusions" class="slide level2">
-<h2>Conclusions</h2>
+<section class="slide level2">
+
+<p><iframe data-preload="" data-src="water_balance_all_years.html" title="Results" style="width: 100%; height: 75vh; max-height: none; border: none;"> </iframe></p>
 <ul>
-<li><p>A lower water capacity leads to drier soil, especially in the warm months.</p></li>
-<li><p>In warmer and drier climates (Spain) this leads to times with completely dried out soil.</p></li>
-<li><p>In the summer months the soil does not completely dry out in sweden and germany -&gt; model issue or realistic respresentation?</p>
+<li>Values: <code>c_s</code>: 10, 210, 420, 600 mm</li>
+<li>Saturated soil → precipitation ≈ next-day runoff</li>
+<li>Negative ET flux == condensation</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<div class="columns">
+<div class="column" style="width:30%;">
+<h3 id="conclusions">Conclusions</h3>
 <ul>
-<li>look into the model: is there a cutoff where no more water is taken from the soil?</li>
-<li>a days precipitation is represented as soil moisture because its runoff is only accounted for on the next timestep (?)</li>
+<li>Less water capacity <br>→ more runoff <br>→ drier soils</li>
+<li>In warmer and drier climates (Spain), this leads to times with completely dried-out soil.</li>
+</ul>
+</div><div class="column" style="width:30%;">
+<h3 id="open-questions">Open questions</h3>
+<ul>
+<li>Were our soil values realistic?</li>
+<li>Which soil type do our values correspond to?</li>
+</ul>
+</div><div class="column" style="width:30%;">
+<h3 id="outlook">Outlook</h3>
+<ul>
+<li>Implementing soil types in the model
+<ul>
+<li>Values of Soil Typed</li>
+<li>Soil types by Area</li>
 </ul></li>
 </ul>
+</div></div>
 
 </section>
     </div>

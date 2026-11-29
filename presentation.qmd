@@ -1,6 +1,6 @@
 ---
 title: "Water Balance Model"
-subtitle: "Comparing model outputs across varying water capacities "
+subtitle: "Comparing model outputs across varying water capacities"
 author: "Niklas, Lara"
 format:
   revealjs:
@@ -9,33 +9,39 @@ format:
     transition: fade
     width: 1600
     height: 1100
+
 ---
 
-## Results
+  <iframe data-preload
+    data-src="water_balance_all_years.html"
+    title="Results"
+    style="width: 100%; height: 75vh; max-height: none; border: none;">
+  </iframe>
 
-<iframe
-  data-src="water_balance_all_years.html"
-  title="Results"
-  width="100%"
-  height="100%"
-  style="border: none;">
-</iframe>
+- Values: `c_s`: 10, 210, 420, 600 mm
+- Saturated soil → precipitation ≈ next-day runoff
+- Negative ET flux == condensation
 
-## Results
-<iframe
-  data-src="water_balance_2012-2014.html"
-  title="Results"
-  width="100%"
-  height="100%"
-  style="border: none;">
-</iframe>
+---
 
+::: {.columns}
+::: {.column width="30%"}
+### Conclusions
+- Less water capacity
+  <br>→ more runoff
+  <br>→ drier soils
+- In warmer and drier climates (Spain), this leads to times with completely dried-out soil.
+:::
 
-## Conclusions
-
-- A lower water capacity leads to drier soil, especially in the warm months.
-- In warmer and drier climates (Spain) this leads to times with completely dried out soil. 
-
-- In the summer months the soil does not completely dry out in sweden and germany -> model issue or realistic respresentation?
-    - look into the model: is there a cutoff where no more water is taken from the soil?
-    - a days precipitation is represented as soil moisture because its runoff is only accounted for on the next timestep (?)
+::: {.column width="30%"}
+### Open questions
+- Were our soil values realistic?
+- Which soil type do our values correspond to?
+:::
+::: {.column width="30%"}
+### Outlook
+- Implementing soil types in the model
+  - Values of Soil Typed
+  - Soil types by Area
+:::
+:::
