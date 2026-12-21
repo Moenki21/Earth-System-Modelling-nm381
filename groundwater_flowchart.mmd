@@ -1,0 +1,16 @@
+flowchart TD
+    precip[Precipitation] 
+    soil[(Soil water)]
+    sr[surface runoff]
+    ssr[sub-surface runoff]
+    gw[(Groundwater)]
+    et[Evapotranspiration]
+    runoff[Total runoff]
+
+    soil --> et
+    precip-->soil -->sr
+    soil -->gw --> ssr
+    ssr --> runoff
+    sr --> runoff
+    
+    %% gw -->| Capillary flow --lassen wir weg--| soil
